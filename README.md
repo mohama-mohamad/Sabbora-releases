@@ -23,6 +23,22 @@ An education center needs the screen of one computer to appear on every other on
 type each time and without the internet. Sabbora does that, and lets the person presenting watch,
 help and manage the computers in the room.
 
+## Screenshots
+
+*The screenshots use demo devices and made-up data.*
+
+### English
+
+| Devices | Broadcast |
+|:---:|:---:|
+| ![Devices](images/devices.png) | ![Broadcast](images/broadcast.png) |
+
+### العربية
+
+| الأجهزة | البث |
+|:---:|:---:|
+| ![الأجهزة](images/ar-devices.png) | ![البث](images/ar-broadcast.png) |
+
 ## Features
 
 - **Screen broadcast** to the room, as sharp text or smooth video, with microphone, freeze and a drawing pen.
